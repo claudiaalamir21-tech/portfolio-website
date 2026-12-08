@@ -54,7 +54,7 @@ export function CaseStudy({ p, onClose }: { p: Project; onClose: () => void }) {
     >
       <div className="mx-auto max-w-[1300px] px-5 pb-24 pt-8 md:px-10">
         <div className="label flex items-center justify-between border-b border-line pb-5 text-wine">
-          <span>Case study / {p.index} — 005</span>
+          <span>Case study / {p.index}</span>
           <button onClick={onClose} className="link-underline min-h-11 pb-1" autoFocus>
             Close ✕
           </button>
