@@ -104,7 +104,7 @@ function ProjectSection({ p, onOpen }: { p: Project; onOpen: (p: Project) => voi
   const text = burgundy ? "text-paper" : "text-deep";
   const muted = burgundy ? "text-nude/85" : "text-deep/75";
   const label = burgundy ? "text-rose" : "text-wine";
-  const isPowerBI = p.index === "03" || p.index === "04" || p.index === "05";
+  const isPowerBI = p.index === "03" || p.index === "04" || p.index === "05" || p.index === "06";
   const preview = isPowerBI
     ? <PowerBIVisual p={p} dark={burgundy} />
     : <Dash s={p.shots[0]!} className={burgundy ? "border-nude/25 shadow-[10px_10px_0_var(--wine)]" : "shadow-[10px_10px_0_var(--deep)]"} eager={p.index === "01"} />;
@@ -213,7 +213,7 @@ export function Work() {
             </h2>
             <Reveal delay={0.2}>
               <p className="mt-6 max-w-md text-base leading-relaxed text-muted-foreground">
-                Five analytical projects spanning sales, business intelligence, marketing and supply-chain performance.
+                Six analytical projects spanning sales, business intelligence, marketing, e-commerce and supply-chain performance.
               </p>
             </Reveal>
           </div>
