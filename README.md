@@ -11,7 +11,7 @@ npm ci
 npm run dev
 ```
 
-The development server uses the same `/little-starting-place/` base path as the production site.
+The development server uses the same `/portfolio-website/` base path as the production site.
 
 ## Quality checks
 
@@ -32,6 +32,6 @@ npm run preview
 
 The repository includes a GitHub Actions workflow that tests, builds, and deploys the static site. In the repository settings, set **Pages → Build and deployment → Source** to **GitHub Actions**. A push to `main` then publishes the site at:
 
-`https://bishoo11.github.io/little-starting-place/`
+`https://claudiaalamir21-tech.github.io/portfolio-website/`
 
 The Vite base path, router base path, static assets, and SPA fallback are configured for that project URL.
