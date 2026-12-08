@@ -205,7 +205,7 @@ export const projects: Project[] = [
       { src: sCust.url, label: "Customers", alt: "Supply chain customer analysis page", w: 1328, h: 734 },
       { src: sRec.url, label: "Recommendations", alt: "Supply chain recommendations page", w: 1328, h: 734 },
     ],
-  },,
+  },
 
   {
     index: "06",
