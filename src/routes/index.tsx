@@ -3,7 +3,6 @@ import { About } from "@/components/portfolio/About";
 import { Contact } from "@/components/portfolio/Contact";
 import { Cursor } from "@/components/portfolio/Cursor";
 import { Hero } from "@/components/portfolio/Hero";
-import { Insight } from "@/components/portfolio/Insight";
 import { Intro } from "@/components/portfolio/Intro";
 import { Marquee } from "@/components/portfolio/Marquee";
 import { Nav } from "@/components/portfolio/Nav";
@@ -42,7 +41,6 @@ function Index() {
         <Work />
         <About />
         <Toolkit />
-        <Insight />
         <Contact />
       </main>
     </div>
