@@ -6,7 +6,7 @@ import { Reveal } from "./Reveal";
 
 const ease = [0.76, 0, 0.24, 1] as const;
 
-const tools = (p: Project) => p.meta.find((m) => m.label === "Tools")?.value ?? "";
+const tools = (p: Project) => p.meta.find((m) => m.label === "Tools")?.value ?? p.tags.join(" · ");
 const short = (t: string) => {
   const m = t.match(/^.*?[.!?](\s|$)/);
   return (m ? m[0] : t).trim();
@@ -14,8 +14,8 @@ const short = (t: string) => {
 
 // Homepage = trailer. Only these headline metrics show here; the rest live in the case study.
 const HEADLINE: Record<string, string[]> = {
-  "05": ["Total sales", "Profit margin"],
-  "06": ["Total sales", "Orders"],
+  "05": ["Total sales", "Orders"],
+  "06": ["Total sales", "Profit margin"],
 };
 
 // Observes an unclipped wrapper; the clipped child animates via variants.
