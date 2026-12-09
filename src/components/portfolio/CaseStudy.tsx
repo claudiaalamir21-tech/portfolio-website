@@ -118,7 +118,7 @@ export function CaseStudy({ p, onClose }: { p: Project; onClose: () => void }) {
             />
           </div>
           <figcaption className="label mt-5 text-[0.6rem] text-muted-foreground">
-            Report landing page · Explore the complete report in the project repository.
+            {p.shots[0]!.label} · Explore the complete project in the repository.
           </figcaption>
         </figure>
 
