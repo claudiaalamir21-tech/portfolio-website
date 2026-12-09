@@ -37,12 +37,13 @@ export function About() {
         </div>
         <div className="space-y-6 text-lg leading-relaxed text-nude md:col-span-5 md:col-start-8 md:pt-14 md:text-xl">
           <p>
-            I'm Claudia Al-Amir, a data analyst focused on turning complex information into clear, useful stories. I enjoy
-            exploring business questions, finding patterns in data, and presenting findings in a way that supports better decisions.
+            I'm Claudia Al-Amir, and I'm interested in how data can bring clarity to business questions and support better-informed decisions.
           </p>
           <p>
-            My portfolio reflects my ongoing learning through hands-on projects in Excel and Power BI, from data preparation and analysis
-            to dashboards, reporting, and recommendations.
+            Through hands-on projects, I work across the analytical process — from preparing and exploring data to building dashboards, identifying patterns, and translating findings into practical recommendations.
+          </p>
+          <p>
+            Using tools such as Excel, SQL, Python, Power BI, and Tableau, I've explored business challenges across sales, marketing, e-commerce, and operations. I value thoughtful analysis, attention to detail, and clear communication — because understanding what the numbers show is only part of the story; understanding why they matter is what makes analysis useful.
           </p>
         </div>
 
