@@ -1,5 +1,5 @@
 import { AnimatePresence, motion } from "framer-motion";
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import { projects, type Project, type Shot } from "@/data/portfolio";
 import { CaseStudy } from "./CaseStudy";
 import { Reveal } from "./Reveal";
@@ -7,10 +7,6 @@ import { Reveal } from "./Reveal";
 const ease = [0.76, 0, 0.24, 1] as const;
 
 const tools = (p: Project) => p.meta.find((m) => m.label === "Tools")?.value ?? p.tags.join(" · ");
-const short = (t: string) => {
-  const m = t.match(/^.*?[.!?](\s|$)/);
-  return (m ? m[0] : t).trim();
-};
 
 // Homepage = trailer. Only these headline metrics show here; the rest live in the case study.
 const HEADLINE: Record<string, string[]> = {
