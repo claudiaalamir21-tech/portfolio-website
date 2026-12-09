@@ -2,8 +2,6 @@ import { motion, useScroll, useTransform } from "framer-motion";
 import { useRef } from "react";
 import { Reveal } from "./Reveal";
 
-const quote = ["Good analysis doesn't stop", "at what happened. It helps us", "understand what to do next.”"];
-
 export function About() {
   const ref = useRef<HTMLElement>(null);
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start end", "end start"] });
@@ -19,8 +17,8 @@ export function About() {
         perspective
       </motion.span>
 
-      <div className="relative mx-auto grid max-w-[1500px] gap-10 md:grid-cols-12">
-        <div className="md:col-span-6">
+      <div className="relative mx-auto grid max-w-[1500px] gap-y-10 md:grid-cols-12 md:gap-x-14">
+        <div className="md:col-span-5">
           <Reveal>
             <span className="label text-nude">A little about me</span>
           </Reveal>
@@ -35,7 +33,8 @@ export function About() {
             </Reveal>
           </h2>
         </div>
-        <div className="space-y-6 text-lg leading-relaxed text-nude md:col-span-5 md:col-start-8 md:pt-14 md:text-xl">
+
+        <div className="space-y-6 text-lg leading-relaxed text-nude md:col-span-7 md:col-start-6 md:pt-10 md:text-xl">
           <p>
             I'm Claudia Al-Amir, and I'm interested in how data can bring clarity to business questions and support better-informed decisions.
           </p>
@@ -45,20 +44,11 @@ export function About() {
           <p>
             Using tools such as Excel, SQL, Python, Power BI, and Tableau, I've explored business challenges across sales, marketing, e-commerce, and operations. I value thoughtful analysis, attention to detail, and clear communication — because understanding what the numbers show is only part of the story; understanding why they matter is what makes analysis useful.
           </p>
-        </div>
 
-        <blockquote className="mt-4 border-t border-paper/20 pt-8 md:col-span-11 md:mt-8">
-          <span className="display text-7xl leading-none text-rose" aria-hidden="true">
-            “
-          </span>
-          <p className="display -mt-6 text-3xl italic text-paper md:text-5xl">
-            {quote.map((l, i) => (
-              <Reveal key={i} delay={i * 0.12}>
-                {l}
-              </Reveal>
-            ))}
+          <p className="border-l border-rose/70 pl-5 pt-1 font-display text-2xl italic leading-snug text-paper md:mt-10 md:text-3xl">
+            “Good analysis doesn't stop at what happened. It helps us understand what to do next.”
           </p>
-        </blockquote>
+        </div>
       </div>
     </section>
   );
